@@ -147,6 +147,11 @@ SPECIAL_EVENT_KEYWORDS = {
     #     "zh-tw": "贖罪",
     #     "zh-cn": "赎罪",
     # }
+    "Defend the Faithful": {
+        "en": "Defend the Faithful",
+        "zh-tw": "守護信眾",
+        "zh-cn": "守护信众",
+    },
 }
 
 MISSION_TYPE_KEYWORDS = {
