@@ -515,4 +515,40 @@ MISSION_MODIFIERS = {
         "zh-tw": "#贖罪 #高強度 #突擊兵部隊",
         "zh-cn": "#赎罪 #高强度 #突击兵部队",
     },
+    # Special Event Modifiers - Defend the Faithful
+    "saints_grudge_core": {
+        "en": "#Defend the Faithful",
+        "zh-tw": "#守護信眾",
+        "zh-cn": "#守护信众",
+    },
+    "saints_grudge_core_more_res": {
+        "en": "#Defend the Faithful #Hi-Intensity",
+        "zh-tw": "#守護信眾 #高強度",
+        "zh-cn": "#守护信众 #高强度",
+    },
+    "saints_grudge_core_waves_spec": {
+        "en": "#Defend the Faithful #Shock Troop",
+        "zh-tw": "#守護信眾 #突擊兵部隊",
+        "zh-cn": "#守护信众 #突击兵部队",
+    },
+    "saints_grudge_core_hunt_grou": {
+        "en": "#Defend the Faithful #Hunting Grounds",
+        "zh-tw": "#守護信眾 #狩獵場",
+        "zh-cn": "#守护信众 #狩猎场",
+    },
+    "saints_grudge_core_darkness": {
+        "en": "#Defend the Faithful #Hi-Intensity #Power Supply Interruption",
+        "zh-tw": "#守護信眾 #高強度 #供電中斷",
+        "zh-cn": "#守护信众 #高强度 #供电中断",
+    },
+    "saints_grudge_core_ventilation": {
+        "en": "#Defend the Faithful #Ventilation Purge #Sniper",
+        "zh-tw": "#守護信眾 #清掃通風 #狙擊手",
+        "zh-cn": "#守护信众 #通风净化 #狙击手",
+    },
+    "saints_grudge_core_gas": {
+        "en": "#Defend the Faithful #Toxic Gas",
+        "zh-tw": "#守護信眾 #瘟疫毒氣",
+        "zh-cn": "#守护信众 #瘟疫毒气",
+    },
 }
